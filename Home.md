@@ -2,6 +2,8 @@
 
 Welcome to the central documentation hub. This repository organizes end-to-end technical implementations, architecture blueprints, and Infrastructure as Code (IaC) configurations across the Modern Data Stack.
 
+<img alt="image" src="https://github.com/user-attachments/assets/7bd8cade-8299-4796-b34f-5cada7e7c99f" />
+
 ---
 
 ## 🏗️ Infrastructure as Code (IaC) & Cloud Services
