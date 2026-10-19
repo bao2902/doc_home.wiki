@@ -1,1 +1,72 @@
-Welcome to the doc_home wiki!
+# 🏛️ Enterprise Data & Cloud Engineering Portfolio
+
+Welcome to the central documentation hub. This repository organizes end-to-end technical implementations, architecture blueprints, and Infrastructure as Code (IaC) configurations across the Modern Data Stack.
+
+---
+
+## 🏗️ Infrastructure as Code (IaC) & Cloud Services
+
+### 🛠️ Terraform & AWS Provisioning
+| Step / Component | Architecture Guide | Key Technologies |
+| :--- | :--- | :--- |
+| **01. Setup** | [Setup Terraform Environment](https://github.com/bao2902/doc_terraform/wiki/1.-Setup-Terraform-environment-to-deploy-AWS-infrastructures) | Terraform CLI, AWS Provider, State Management |
+| **02. Pipeline** | [Deploy AWS Glue ETL Job](https://github.com/bao2902/doc_terraform/wiki/2.-Use-Terraform-to-deploy-AWS-Glue-ETL-Job-to-load-data-from-Azure-SQL-Database-to-Snowflake) | Azure SQL $\rightarrow$ AWS Glue $\rightarrow$ Snowflake |
+| **03. Monitoring** | [Deploy Job Monitoring Process](https://github.com/bao2902/doc_terraform/wiki/3.-Use-Terraform-to-deploy-Job-Monitoring-Process-with-AWS-EventBridge,-Lambda,-and-SNS) | EventBridge, Lambda, SNS Notifications |
+
+### ☁️ AWS Native Services
+* **[Azure SQL to Snowflake via Glue Visual ETL](https://github.com/bao2902/doc_aws_glue/wiki/1.-Use-Glue-Visual-ETL-to-load-data-from-Azure-SQL-Database-to-Snowflake)**
+  * *GUI-driven ETL pipeline loading data into Snowflake staging.*
+* **[Glue Crawler & Workflow Setup](https://github.com/bao2902/doc_aws_glue/wiki/2.-Use-Glue-crawler-and-workflow)**
+  * *Automated Data Catalog schema discovery and job orchestration.*
+* **[DynamoDB to Amazon S3 (Zero-ETL)](https://github.com/bao2902/doc_aws_glue/wiki/3.-Use-Glue-Zero-ETL-to-load-data-from-DynamoDB-to-S3)**
+  * *Continuous, low-latency replication of NoSQL data into S3.*
+* **[Serverless Glue Job Monitoring](https://github.com/bao2902/doc_aws_lambda/wiki/Monitor-AWS-Glue-ETL-Job-with-CloudWatch,-EventBridge,-Lambda,-and-SNS)**
+  * *Real-time alert system using CloudWatch, EventBridge, Lambda, and SNS.*
+
+---
+
+## ❄️ Snowflake Data Cloud & Security
+
+Security governance, multi-cloud storage integrations, applications, and advanced analytics in Snowflake.
+
+| Category | Deep-Dive Implementation | Focus Area |
+| :--- | :--- | :--- |
+| **Security & Auth** | [Security & Access Control](https://github.com/bao2902/doc_snowflake/wiki/1.-Use-Snowflake-RSA-Key%E2%80%90Pair-Authentication,-Dynamic-Data-Masking,-Column%E2%80%90Level-Encryption-&-Decryption) | RSA Key-Pair, Dynamic Data Masking, Column Encryption |
+| **External Integrations**| [External Cloud Storage Access](https://github.com/bao2902/doc_snowflake/wiki/2.-Use-Snowflake-to-query-AWS-S3-and-Azure-Storage) | Querying AWS S3 & Azure Storage |
+| **Code Execution** | [Python Execution & Notebooks](https://github.com/bao2902/doc_snowflake/wiki/3.-Use-Snowflake-Python-File-and-Notebook) | Snowpark Python scripts & Snowflake Notebooks |
+| **Analytics & Apps** | [Streamlit Apps & Semantic Layer](https://github.com/bao2902/doc_snowflake/wiki/4.-Use-Snowflake-Streamlit-App-and-Semantic-View) | Native Streamlit Applications & Semantic Views |
+
+---
+
+## 🧱 Azure Databricks Lakehouse & Governance
+
+Unified Lakehouse architecture, Delta Lake ingestion, and Unity Catalog governance.
+
+* **[1. Azure Databricks Infrastructure Setup](https://github.com/bao2902/doc_azure_databricks/wiki/1.-Create-Azure-Databricks-infrastructures)**
+  * *Cloud workspace provisioning, storage access, and resource configuration.*
+* **[2.1. Azure SQL to Databricks Catalog](https://github.com/bao2902/doc_azure_databricks/wiki/2.1.-Use-Databricks-Ingestion-Pipeline-to-load-data-from-Azure-SQL-Database-to-Databricks-Catalog)**
+  * *Managed ingestion pipelines loading relational data into Catalog tables.*
+* **[2.2. Azure Storage to Unity Catalog](https://github.com/bao2902/doc_azure_databricks/wiki/2.2.-Use-Databricks-Notebook-to-load-data-from-Azure-Storage-to-Databricks-Unity-Catalog)**
+  * *Notebook-driven data loading with Unity Catalog governance.*
+* **[2.3. Auto Loader & Lakeflow Job Execution](https://github.com/bao2902/doc_azure_databricks/wiki/2.3.-Use-Databricks-Auto-Loader-and-Lakeflow-Job-to-load-data-from-Catalog-Volume-to-Delta-Table)**
+  * *Streaming file ingestion using Auto Loader and Lakeflow Job workflows.*
+
+---
+
+## 🔄 Ingestion, Streaming & Transformation (ELT / Reverse ETL)
+
+### ⚡ Streaming & Log-Based CDC
+* **[PostgreSQL to Snowflake via Kafka CDC](https://github.com/bao2902/doc_logbasedcdc/wiki/Use-Kafka-to-stream-data-from-PostgreSQL-to-Snowflake)**
+  * *Log-based Change Data Capture with Debezium, Apache Kafka, and Snowflake Sink.*
+
+### 🚚 Fivetran Ingestion & Activations
+* **[On-Premises SQL Server to Snowflake Ingestion](https://github.com/bao2902/doc_fivetran/wiki/1.-Use-Fivetran-to-load-data-from-On-Premise-SQL-Server-to-Snowflake)**
+  * *Automated raw database ingestion to Snowflake staging.*
+* **[Fivetran & dbt Core Data Transformation](https://github.com/bao2902/doc_fivetran/wiki/2.-Use-Fivetran-and-dbt-Core-to-transform-data-in-Snowflake)**
+  * *In-warehouse modeling integrated with Fivetran connectors.*
+* **[Snowflake to AWS S3 Reverse ETL](https://github.com/bao2902/doc_fivetran/wiki/3.-Use-Fivetran-Activations-Reverse-ETL-to-move-data-from-Snowflake-to-AWS-S3)**
+  * *Data activation moving refined Snowflake tables back to cloud storage.*
+
+### 🛠️ dbt Transformation Architecture
+* **[dbt Cloud & Fivetran Transformations](https://github.com/bao2902/doc_dbt/wiki/Use-dbt-Cloud-and-Fivetran-to-transform-data-in-Snowflake)**
+  * *Managed dbt Cloud CI/CD orchestration, scheduled runs, and documentation.*
