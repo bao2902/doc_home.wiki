@@ -42,7 +42,7 @@ Security governance, multi-cloud storage integrations, applications, and advance
 
 ## 🧱 Azure Databricks Lakehouse & Governance
 
-Unified Lakehouse architecture, Delta Lake ingestion, and Unity Catalog governance.
+Unified Lakehouse architecture, Delta Lake ingestion, real-time streaming, and enterprise IAM security.
 
 * **[1. Azure Databricks Infrastructure Setup](https://github.com/bao2902/doc_azure_databricks/wiki/1.-Create-Azure-Databricks-infrastructures)**
   * *Cloud workspace provisioning, storage access, and resource configuration.*
@@ -51,7 +51,11 @@ Unified Lakehouse architecture, Delta Lake ingestion, and Unity Catalog governan
 * **[2.2. Azure Storage to Unity Catalog](https://github.com/bao2902/doc_azure_databricks/wiki/2.2.-Use-Databricks-Notebook-to-load-data-from-Azure-Storage-to-Databricks-Unity-Catalog)**
   * *Notebook-driven data loading with Unity Catalog governance.*
 * **[2.3. Auto Loader & Lakeflow Job Execution](https://github.com/bao2902/doc_azure_databricks/wiki/2.3.-Use-Databricks-Auto-Loader-and-Lakeflow-Job-to-load-data-from-Catalog-Volume-to-Delta-Table)**
-  * *Streaming file ingestion using Auto Loader and Lakeflow Job workflows.*
+  * *Incremental file ingestion using Auto Loader and Lakeflow Job workflows.*
+* **[2.4. PySpark Structured Streaming Transformation](https://github.com/bao2902/doc_azure_databricks/wiki/2.4.-Use-Databricks-PySpark-Structured-Streaming-to-transform-data-from-Catalog-Volume-to-Delta-Table)**
+  * *Real-time continuous stream processing and transformations into Delta tables.*
+* **[3. Enterprise IAM & Service Principal Integration](https://github.com/bao2902/doc_azure_databricks/wiki/3.-Integrate-Databricks-workspace-access-with-Microsoft-Entra-ID-and-Service-Principals-using-Azure-Managed-Identities)**
+  * *Workspace access control with Microsoft Entra ID and Azure Managed Identities.*
 
 ---
 
