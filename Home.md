@@ -1,3 +1,4 @@
+
 # 🏛️ Enterprise Data & Cloud Engineering Portfolio
 
 Welcome to the central documentation hub. This repository organizes end-to-end technical implementations, architecture blueprints, and Infrastructure as Code (IaC) configurations across the Modern Data Stack.
@@ -76,3 +77,10 @@ Unified Lakehouse architecture, Delta Lake ingestion, real-time streaming, and e
 ### 🛠️ dbt Transformation Architecture
 * **[dbt Cloud & Fivetran Transformations](https://github.com/bao2902/doc_dbt/wiki/Use-dbt-Cloud-and-Fivetran-to-transform-data-in-Snowflake)**
   * *Managed dbt Cloud CI/CD orchestration, scheduled runs, and documentation.*
+
+---
+
+## 📜 API Design & Data Documentation
+
+* **[OpenAPI Specification Management with Redocly](https://github.com/bao2902/doc_openapi/wiki/Use-Redocly-to-lint,-preview,-and-build-OpenAPI-Specification)**
+  * *API schema linting, interactive previewing, and automated HTML documentation builds.*
