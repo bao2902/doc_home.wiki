@@ -28,8 +28,9 @@ Welcome to the central documentation hub. This repository organizes end-to-end t
 
 ---
 
-## ❄️ Snowflake Data Cloud & Security
+## 🗄️ Data Warehousing & Cloud Databases
 
+### ❄️ Snowflake Data Cloud & Security
 Security governance, multi-cloud storage integrations, applications, and advanced analytics in Snowflake.
 
 | Category | Deep-Dive Implementation | Focus Area |
@@ -38,6 +39,10 @@ Security governance, multi-cloud storage integrations, applications, and advance
 | **External Integrations**| [External Cloud Storage Access](https://github.com/bao2902/doc_snowflake/wiki/2.-Use-Snowflake-to-query-AWS-S3-and-Azure-Storage) | Querying AWS S3 & Azure Storage |
 | **Code Execution** | [Python Execution & Notebooks](https://github.com/bao2902/doc_snowflake/wiki/3.-Use-Snowflake-Python-File-and-Notebook) | Snowpark Python scripts & Snowflake Notebooks |
 | **Analytics & Apps** | [Streamlit Apps & Semantic Layer](https://github.com/bao2902/doc_snowflake/wiki/4.-Use-Snowflake-Streamlit-App-and-Semantic-View) | Native Streamlit Applications & Semantic Views |
+
+### 🔷 Relational Data Warehousing
+* **[Kimball Star Schema Design in Azure SQL Database](https://github.com/bao2902/doc_azure_sql_database/wiki/Design-and-Implement-Kimball-Star-Schema-Data-Warehouse-in-Azure-SQL-Database)**
+  * *Dimensional modeling, Fact and Dimension table design, and relational DW implementation.*
 
 ---
 
