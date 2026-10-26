@@ -1,9 +1,43 @@
 
 # 🏛️ Enterprise Data & Cloud Engineering Portfolio
 
-Welcome to the central documentation hub. This repository organizes end-to-end technical implementations, architecture blueprints, and Infrastructure as Code (IaC) configurations across the Modern Data Stack.
+Welcome to the central documentation hub. This hub organizes real-world enterprise career experience alongside technical implementations, architecture blueprints, and Infrastructure as Code (IaC) configurations across the Modern Data Stack.
 
 <img alt="image" src="https://github.com/user-attachments/assets/7bd8cade-8299-4796-b34f-5cada7e7c99f" />
+
+---
+
+## 💼 Production Projects & Enterprise Experience
+
+Direct link to comprehensive industry project history: **[View All Production Projects](https://github.com/bao2902/doc_project/wiki/Production-Projects)**
+
+### 🏢 KMS Technology
+* **Dean Leadership Dashboard Data Solution**
+  * *Engineered an end-to-end Snowflake data platform powering leadership analytics and executive reporting.*
+
+### 🏢 NashTech
+1. **Enterprise Azure SQL Data Warehouse Architectures**
+2. **Automated Data Archiving & Lakehouse Integration**
+3. **Healthcare Workforce Data Warehouse Modernization**
+4. **Environmental Data Platform Engineering**
+5. **Media Advertising Database Optimization**
+
+### 🏢 TitanDMS
+1. **Enterprise DMS Database Engineering**
+2. **Cross-Platform Data Migration**
+
+### 🏢 Cosatech
+1. **Cloud Migration Engineering**
+2. **Batch Application Development & Support**
+
+### 🏢 CSC (DXC Technology)
+1. **Healthcare-Operative Data Framework & Web Applications Maintenance, Support, & Enhancement**
+
+### 🏢 Global Vision
+1. **Point Of Sales (POS) Applications Maintenance, Support, & Development**
+
+### 🏢 Viet Knowledge
+1. **Accounting & Human Resource Applications Maintenance, Support, & Development**
 
 ---
 
