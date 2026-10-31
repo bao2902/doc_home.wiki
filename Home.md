@@ -1,7 +1,7 @@
 
 # 🏛️ Enterprise Data & Cloud Engineering Portfolio
 
-Welcome to the central documentation hub. This hub organizes real-world enterprise career experience alongside technical implementations, architecture blueprints, and Infrastructure as Code (IaC) configurations across the Modern Data Stack.
+Welcome to the central documentation hub. This repository organizes end-to-end industry career experience, modern data architectures, AI agent engineering, and Infrastructure as Code (IaC) blueprints across the enterprise software and data stack.
 
 <img alt="image" src="https://github.com/user-attachments/assets/7bd8cade-8299-4796-b34f-5cada7e7c99f" />
 
@@ -9,11 +9,11 @@ Welcome to the central documentation hub. This hub organizes real-world enterpri
 
 ## 💼 Production Projects & Enterprise Experience
 
-Direct link to comprehensive industry project history: **[View All Production Projects](https://github.com/bao2902/doc_project/wiki/Production-Projects)**
+Direct link to detailed project breakdowns: **[View All Production Projects](https://github.com/bao2902/doc_project/wiki/Production-Projects)**
 
 ### 🏢 KMS Technology
 * **Dean Leadership Dashboard Data Solution**
-  * *Engineered an end-to-end Snowflake data platform powering leadership analytics and executive reporting.*
+  * *Engineered an end-to-end Snowflake data solution powering executive analytics.*
 
 ### 🏢 NashTech
 1. **Enterprise Azure SQL Data Warehouse Architectures**
@@ -38,6 +38,18 @@ Direct link to comprehensive industry project history: **[View All Production Pr
 
 ### 🏢 Viet Knowledge
 1. **Accounting & Human Resource Applications Maintenance, Support, & Development**
+
+---
+
+## 🤖 AI Engineering & Development Methodologies
+
+### 🧠 AI Agent Frameworks
+* **[Claude Code Custom Agent Skills](https://github.com/bao2902/doc_claude/wiki/Define-and-Use-Claude-Code-Custom-Agent-Skills)**
+  * *Defining, configuring, and invoking custom tools and capabilities within Claude Code workflows.*
+
+### 📋 Spec-Driven Development (SDD)
+* **[Spec-Driven Development for AWS Glue, Snowflake & Terraform](https://github.com/bao2902/doc_sdd/wiki/Use-Spec%E2%80%90Driven-Development-for-AWS-Glue-PySpark-ETL-Job,-Snowflake-DDL,-and-Terraform-IaC)**
+  * *Executable specification workflow generating Glue PySpark ETL scripts, Snowflake DDL schemas, and Terraform IaC.*
 
 ---
 
