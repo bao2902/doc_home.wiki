@@ -1,7 +1,7 @@
 
 # 🏛️ Enterprise Data & Cloud Engineering Portfolio
 
-Welcome to the central documentation hub. This repository organizes end-to-end industry career experience, modern data architectures, AI agent engineering, and Infrastructure as Code (IaC) blueprints across the enterprise software and data stack.
+Welcome to the central documentation hub. This repository organizes end-to-end industry career experience, modern data architectures, AI agent engineering, CI/CD pipelines, and Infrastructure as Code (IaC) blueprints across the enterprise software and data stack.
 
 <img alt="image" src="https://github.com/user-attachments/assets/e797c556-ec32-48bf-99c6-b1b2f3575103" />
 
@@ -53,7 +53,7 @@ Direct link to detailed project breakdowns: **[View All Production Projects](htt
 
 ---
 
-## 🏗️ Infrastructure as Code (IaC) & Cloud Services
+## 🏗️ Infrastructure as Code (IaC), CI/CD & Cloud Services
 
 ### 🛠️ Terraform & AWS Provisioning
 | Step / Component | Architecture Guide | Key Technologies |
@@ -61,6 +61,10 @@ Direct link to detailed project breakdowns: **[View All Production Projects](htt
 | **01. Setup** | [Setup Terraform Environment](https://github.com/bao2902/doc_terraform/wiki/1.-Setup-Terraform-environment-to-deploy-AWS-infrastructures) | Terraform CLI, AWS Provider, State Management |
 | **02. Pipeline** | [Deploy AWS Glue ETL Job](https://github.com/bao2902/doc_terraform/wiki/2.-Use-Terraform-to-deploy-AWS-Glue-ETL-Job-to-load-data-from-Azure-SQL-Database-to-Snowflake) | Azure SQL $\rightarrow$ AWS Glue $\rightarrow$ Snowflake |
 | **03. Monitoring** | [Deploy Job Monitoring Process](https://github.com/bao2902/doc_terraform/wiki/3.-Use-Terraform-to-deploy-Job-Monitoring-Process-with-AWS-EventBridge,-Lambda,-and-SNS) | EventBridge, Lambda, SNS Notifications |
+
+### 🔄 CI/CD & Database Migrations
+* **[GitHub Actions & schemachange Deployment for Snowflake](https://github.com/bao2902/doc_github/wiki/Use-GitHub-Actions-workflow-and-schemachange-tool-to-deploy-Snowflake-SQL-scripts)**
+  * *Automated DevOps pipeline executing versioned Snowflake SQL scripts using GitHub Actions and schemachange.*
 
 ### ☁️ AWS Native Services
 * **[Azure SQL to Snowflake via Glue Visual ETL](https://github.com/bao2902/doc_aws_glue/wiki/1.-Use-Glue-Visual-ETL-to-load-data-from-Azure-SQL-Database-to-Snowflake)**
@@ -98,16 +102,20 @@ Unified Lakehouse architecture, Delta Lake ingestion, real-time streaming, and e
 
 * **[1. Azure Databricks Infrastructure Setup](https://github.com/bao2902/doc_azure_databricks/wiki/1.-Create-Azure-Databricks-infrastructures)**
   * *Cloud workspace provisioning, storage access, and resource configuration.*
-* **[2.1. Azure SQL to Databricks Catalog](https://github.com/bao2902/doc_azure_databricks/wiki/2.1.-Use-Databricks-Ingestion-Pipeline-to-load-data-from-Azure-SQL-Database-to-Databricks-Catalog)**
-  * *Managed ingestion pipelines loading relational data into Catalog tables.*
-* **[2.2. Azure Storage to Unity Catalog](https://github.com/bao2902/doc_azure_databricks/wiki/2.2.-Use-Databricks-Notebook-to-load-data-from-Azure-Storage-to-Databricks-Unity-Catalog)**
-  * *Notebook-driven data loading with Unity Catalog governance.*
-* **[2.3. Auto Loader & Lakeflow Job Execution](https://github.com/bao2902/doc_azure_databricks/wiki/2.3.-Use-Databricks-Auto-Loader-and-Lakeflow-Job-to-load-data-from-Catalog-Volume-to-Delta-Table)**
-  * *Incremental file ingestion using Auto Loader and Lakeflow Job workflows.*
-* **[2.4. PySpark Structured Streaming Transformation](https://github.com/bao2902/doc_azure_databricks/wiki/2.4.-Use-Databricks-PySpark-Structured-Streaming-to-transform-data-from-Catalog-Volume-to-Delta-Table)**
-  * *Real-time continuous stream processing and transformations into Delta tables.*
-* **[3. Enterprise IAM & Service Principal Integration](https://github.com/bao2902/doc_azure_databricks/wiki/3.-Integrate-Databricks-workspace-access-with-Microsoft-Entra-ID-and-Service-Principals-using-Azure-Managed-Identities)**
+* **[1.2 Enterprise IAM & Service Principal Integration](https://github.com/bao2902/doc_azure_databricks/wiki/1.2.-Integrate-Databricks-workspace-access-with-Microsoft-Entra-ID-and-Service-Principals-using-Azure-Managed-Identities)**
   * *Workspace access control with Microsoft Entra ID and Azure Managed Identities.*
+* **[2.1 Azure SQL to Databricks Catalog](https://github.com/bao2902/doc_azure_databricks/wiki/2.1.-Use-Databricks-Ingestion-Pipeline-to-load-data-from-Azure-SQL-Database-to-Databricks-Catalog)**
+  * *Managed ingestion pipelines loading relational data into Catalog tables.*
+* **[2.2 Azure Storage to Unity Catalog](https://github.com/bao2902/doc_azure_databricks/wiki/2.2.-Use-Databricks-Notebook-to-load-data-from-Azure-Storage-to-Databricks-Unity-Catalog)**
+  * *Notebook-driven data loading with Unity Catalog governance.*
+* **[2.3 Auto Loader & Lakeflow Job Execution](https://github.com/bao2902/doc_azure_databricks/wiki/2.3.-Use-Databricks-Auto-Loader-and-Lakeflow-Job-to-load-data-from-Catalog-Volume-to-Delta-Table)**
+  * *Incremental file ingestion using Auto Loader and Lakeflow Job workflows.*
+* **[2.4 PySpark Structured Streaming Transformation](https://github.com/bao2902/doc_azure_databricks/wiki/2.4.-Use-Databricks-PySpark-Structured-Streaming-to-transform-data-from-Catalog-Volume-to-Delta-Table)**
+  * *Real-time continuous stream processing and transformations into Delta tables.*
+* **[2.5 Databricks Lakeflow Spark Declarative Pipeline](https://github.com/bao2902/doc_azure_databricks/wiki/2.5.-Use-Databricks-Lakeflow-Spark-Declarative-Pipeline-to-load-data-from-Unity-Catalog-Volume-to-Delta-Table)**
+  * *Declarative data pipeline management from Unity Catalog Volume to Delta tables.*
+* **[2.6 Advanced Workflows & Delta CDF Processing](https://github.com/bao2902/doc_azure_databricks/wiki/2.6.-Combine-Notebook-Widgets,-Auto-Loader,-Job-API,-Stream%E2%80%90Static-Join,-and-Delta-Change-Data-Feed)**
+  * *Parametrized ingestion utilizing Notebook Widgets, Job API automation, Stream-Static Joins, and Delta Change Data Feed (CDF).*
 
 ---
 
