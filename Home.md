@@ -1,10 +1,9 @@
 
 # 🏛️ Enterprise Data & Cloud Engineering Portfolio
 
-Welcome to the central documentation hub. This repository organizes end-to-end industry career experience, modern data architectures, AI agent engineering, CI/CD pipelines, and Infrastructure as Code (IaC) blueprints across the enterprise software and data stack.
+Welcome to the central documentation hub. This repository organizes end-to-end industry career experience, modern data architectures, AI agent engineering, CI/CD pipelines, best practices, and Infrastructure as Code (IaC) blueprints across the enterprise software and data stack.
 
 <img alt="image" src="https://github.com/user-attachments/assets/8f183358-2059-49eb-8912-ef5de7a8de9f" />
-
 ---
 
 ## 💼 Production Projects & Enterprise Experience
@@ -66,22 +65,28 @@ Direct link to detailed project breakdowns: **[View All Production Projects](htt
 * **[GitHub Actions & schemachange Deployment for Snowflake](https://github.com/bao2902/doc_github/wiki/Use-GitHub-Actions-workflow-and-schemachange-tool-to-deploy-Snowflake-SQL-scripts)**
   * *Automated DevOps pipeline executing versioned Snowflake SQL scripts using GitHub Actions and schemachange.*
 
-### ☁️ AWS Native Services
+### ☁️ AWS Glue & Serverless Data Engineering
 * **[Azure SQL to Snowflake via Glue Visual ETL](https://github.com/bao2902/doc_aws_glue/wiki/1.-Use-Glue-Visual-ETL-to-load-data-from-Azure-SQL-Database-to-Snowflake)**
   * *GUI-driven ETL pipeline loading data into Snowflake staging.*
 * **[Glue Crawler & Workflow Setup](https://github.com/bao2902/doc_aws_glue/wiki/2.-Use-Glue-crawler-and-workflow)**
   * *Automated Data Catalog schema discovery and job orchestration.*
 * **[DynamoDB to Amazon S3 (Zero-ETL)](https://github.com/bao2902/doc_aws_glue/wiki/3.-Use-Glue-Zero-ETL-to-load-data-from-DynamoDB-to-S3)**
   * *Continuous, low-latency replication of NoSQL data into S3.*
+* **[AWS Glue Best Practices](https://github.com/bao2902/doc_aws_glue/wiki/9.-AWS-Glue-Best-Practices)**
+  * *Optimization guidelines for partitioning, DPU sizing, bookmarking, and Spark tuning.*
+
+### ⚡ AWS Lambda Automation & Security
 * **[Serverless Glue Job Monitoring](https://github.com/bao2902/doc_aws_lambda/wiki/Monitor-AWS-Glue-ETL-Job-with-CloudWatch,-EventBridge,-Lambda,-and-SNS)**
   * *Real-time alert system using CloudWatch, EventBridge, Lambda, and SNS.*
+* **[Automated Key-Pair & PAT Rotation](https://github.com/bao2902/doc_aws_lambda/wiki/Use-AWS-Lambda-to-rotate-RSA-key-pairs-and-Programmatic-Access-Tokens-in-AWS-Secrets-Manager-and-Snowflake)**
+  * *Serverless credential lifecycle management rotating RSA key pairs and Programmatic Access Tokens across AWS Secrets Manager and Snowflake.*
 
 ---
 
 ## 🗄️ Data Warehousing & Cloud Databases
 
 ### ❄️ Snowflake Data Cloud & Security
-Security governance, multi-cloud storage integrations, applications, and advanced analytics in Snowflake.
+Security governance, multi-cloud storage integrations, applications, and architectural standards in Snowflake.
 
 | Category | Deep-Dive Implementation | Focus Area |
 | :--- | :--- | :--- |
@@ -89,15 +94,23 @@ Security governance, multi-cloud storage integrations, applications, and advance
 | **External Integrations**| [External Cloud Storage Access](https://github.com/bao2902/doc_snowflake/wiki/2.-Use-Snowflake-to-query-AWS-S3-and-Azure-Storage) | Querying AWS S3 & Azure Storage |
 | **Code Execution** | [Python Execution & Notebooks](https://github.com/bao2902/doc_snowflake/wiki/3.-Use-Snowflake-Python-File-and-Notebook) | Snowpark Python scripts & Snowflake Notebooks |
 | **Analytics & Apps** | [Streamlit Apps & Semantic Layer](https://github.com/bao2902/doc_snowflake/wiki/4.-Use-Snowflake-Streamlit-App-and-Semantic-View) | Native Streamlit Applications & Semantic Views |
+| **Governance & Standards**| [Snowflake Best Practices](https://github.com/bao2902/doc_snowflake/wiki/9.-Snowflake-Best-Practices) | Virtual warehouse sizing, clustering, RBAC, and cost governance |
 
-### 🔷 Relational Data Warehousing
+### 🔷 Azure SQL Database & Relational Data Warehousing
 * **[Kimball Star Schema Design in Azure SQL Database](https://github.com/bao2902/doc_azure_sql_database/wiki/Design-and-Implement-Kimball-Star-Schema-Data-Warehouse-in-Azure-SQL-Database)**
   * *Dimensional modeling, Fact and Dimension table design, and relational DW implementation.*
+* **[Azure SQL Database Best Practices](https://github.com/bao2902/doc_azure_sql_database/wiki/Azure-SQL-Database-Best-Practices)**
+  * *Indexing strategies, query performance tuning, partitioning, and security hardening.*
 
 ---
 
-## 🧱 Azure Databricks Lakehouse & Governance
+## 🧱 Azure Data Platform & Lakehouse Governance
 
+### 🏭 Azure Data Factory (ADF)
+* **[Azure Data Factory Best Practices](https://github.com/bao2902/doc_azure_data_factory/wiki/Azure-Data-Factory-Best-Practices)**
+  * *Pipeline parameterization, integration runtime sizing, error handling, and metadata-driven orchestration.*
+
+### 🧱 Azure Databricks Lakehouse & Governance
 Unified Lakehouse architecture, Delta Lake ingestion, real-time streaming, and enterprise IAM security.
 
 * **[1. Azure Databricks Infrastructure Setup](https://github.com/bao2902/doc_azure_databricks/wiki/1.-Create-Azure-Databricks-infrastructures)**
