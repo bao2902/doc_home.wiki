@@ -4,6 +4,7 @@
 Welcome to the central documentation hub. This repository organizes end-to-end industry career experience, modern data architectures, AI agent engineering, CI/CD pipelines, best practices, and Infrastructure as Code (IaC) blueprints across the enterprise software and data stack.
 
 <img alt="image" src="https://github.com/user-attachments/assets/8f183358-2059-49eb-8912-ef5de7a8de9f" />
+
 ---
 
 ## 💼 Production Projects & Enterprise Experience
@@ -43,12 +44,14 @@ Direct link to detailed project breakdowns: **[View All Production Projects](htt
 ## 🤖 AI Engineering & Development Methodologies
 
 ### 🧠 AI Agent Frameworks
-* **[Claude Code Custom Agent Skills](https://github.com/bao2902/doc_claude/wiki/Define-and-Use-Claude-Code-Custom-Agent-Skills)**
+* **[1. Define and Use Claude Code Custom Agent Skills](https://github.com/bao2902/doc_claude/wiki/1.-Define-and-Use-Claude-Code-Custom-Agent-Skills)**
   * *Defining, configuring, and invoking custom tools and capabilities within Claude Code workflows.*
 
 ### 📋 Spec-Driven Development (SDD)
-* **[Spec-Driven Development for AWS Glue, Snowflake & Terraform](https://github.com/bao2902/doc_sdd/wiki/Use-Spec%E2%80%90Driven-Development-for-AWS-Glue-PySpark-ETL-Job,-Snowflake-DDL,-and-Terraform-IaC)**
+* **[1. Spec-Driven Development for AWS Glue, Snowflake & Terraform](https://github.com/bao2902/doc_sdd/wiki/1.-Use-Spec%E2%80%90Driven-Development-for-AWS-Glue-PySpark-ETL-Job,-Snowflake-DDL,-and-Terraform-IaC)**
   * *Executable specification workflow generating Glue PySpark ETL scripts, Snowflake DDL schemas, and Terraform IaC.*
+* **[2. GitHub Spec-Kit and Claude Code for Spec-Driven Development](https://github.com/bao2902/doc_sdd/wiki/2.-Use-GitHub-Spec-Kit-and-Claude-Code-for-Spec%E2%80%90Driven-Development)**
+  * *Combining GitHub Spec-Kit with Claude Code agents for structured, specification-first software engineering.*
 
 ---
 
@@ -66,19 +69,19 @@ Direct link to detailed project breakdowns: **[View All Production Projects](htt
   * *Automated DevOps pipeline executing versioned Snowflake SQL scripts using GitHub Actions and schemachange.*
 
 ### ☁️ AWS Glue & Serverless Data Engineering
-* **[Azure SQL to Snowflake via Glue Visual ETL](https://github.com/bao2902/doc_aws_glue/wiki/1.-Use-Glue-Visual-ETL-to-load-data-from-Azure-SQL-Database-to-Snowflake)**
+* **[1. Azure SQL to Snowflake via Glue Visual ETL](https://github.com/bao2902/doc_aws_glue/wiki/1.-Use-Glue-Visual-ETL-to-load-data-from-Azure-SQL-Database-to-Snowflake)**
   * *GUI-driven ETL pipeline loading data into Snowflake staging.*
-* **[Glue Crawler & Workflow Setup](https://github.com/bao2902/doc_aws_glue/wiki/2.-Use-Glue-crawler-and-workflow)**
+* **[2. Glue Crawler & Workflow Setup](https://github.com/bao2902/doc_aws_glue/wiki/2.-Use-Glue-crawler-and-workflow)**
   * *Automated Data Catalog schema discovery and job orchestration.*
-* **[DynamoDB to Amazon S3 (Zero-ETL)](https://github.com/bao2902/doc_aws_glue/wiki/3.-Use-Glue-Zero-ETL-to-load-data-from-DynamoDB-to-S3)**
+* **[3. DynamoDB to Amazon S3 (Zero-ETL)](https://github.com/bao2902/doc_aws_glue/wiki/3.-Use-Glue-Zero-ETL-to-load-data-from-DynamoDB-to-S3)**
   * *Continuous, low-latency replication of NoSQL data into S3.*
-* **[AWS Glue Best Practices](https://github.com/bao2902/doc_aws_glue/wiki/9.-AWS-Glue-Best-Practices)**
+* **[9. AWS Glue Best Practices](https://github.com/bao2902/doc_aws_glue/wiki/9.-AWS-Glue-Best-Practices)**
   * *Optimization guidelines for partitioning, DPU sizing, bookmarking, and Spark tuning.*
 
 ### ⚡ AWS Lambda Automation & Security
-* **[Serverless Glue Job Monitoring](https://github.com/bao2902/doc_aws_lambda/wiki/Monitor-AWS-Glue-ETL-Job-with-CloudWatch,-EventBridge,-Lambda,-and-SNS)**
+* **[1. Serverless Glue Job Monitoring](https://github.com/bao2902/doc_aws_lambda/wiki/1.-Monitor-AWS-Glue-ETL-Job-with-CloudWatch,-EventBridge,-Lambda,-and-SNS)**
   * *Real-time alert system using CloudWatch, EventBridge, Lambda, and SNS.*
-* **[Automated Key-Pair & PAT Rotation](https://github.com/bao2902/doc_aws_lambda/wiki/Use-AWS-Lambda-to-rotate-RSA-key-pairs-and-Programmatic-Access-Tokens-in-AWS-Secrets-Manager-and-Snowflake)**
+* **[2. Automated Key-Pair & PAT Rotation](https://github.com/bao2902/doc_aws_lambda/wiki/2.-Use-AWS-Lambda-to-rotate-RSA-key-pairs-and-Programmatic-Access-Tokens-in-AWS-Secrets-Manager-and-Snowflake)**
   * *Serverless credential lifecycle management rotating RSA key pairs and Programmatic Access Tokens across AWS Secrets Manager and Snowflake.*
 
 ---
@@ -90,16 +93,16 @@ Security governance, multi-cloud storage integrations, applications, and archite
 
 | Category | Deep-Dive Implementation | Focus Area |
 | :--- | :--- | :--- |
-| **Security & Auth** | [Security & Access Control](https://github.com/bao2902/doc_snowflake/wiki/1.-Use-Snowflake-RSA-Key%E2%80%90Pair-Authentication,-Dynamic-Data-Masking,-Column%E2%80%90Level-Encryption-&-Decryption) | RSA Key-Pair, Dynamic Data Masking, Column Encryption |
-| **External Integrations**| [External Cloud Storage Access](https://github.com/bao2902/doc_snowflake/wiki/2.-Use-Snowflake-to-query-AWS-S3-and-Azure-Storage) | Querying AWS S3 & Azure Storage |
-| **Code Execution** | [Python Execution & Notebooks](https://github.com/bao2902/doc_snowflake/wiki/3.-Use-Snowflake-Python-File-and-Notebook) | Snowpark Python scripts & Snowflake Notebooks |
-| **Analytics & Apps** | [Streamlit Apps & Semantic Layer](https://github.com/bao2902/doc_snowflake/wiki/4.-Use-Snowflake-Streamlit-App-and-Semantic-View) | Native Streamlit Applications & Semantic Views |
-| **Governance & Standards**| [Snowflake Best Practices](https://github.com/bao2902/doc_snowflake/wiki/9.-Snowflake-Best-Practices) | Virtual warehouse sizing, clustering, RBAC, and cost governance |
+| **Security & Auth** | [1. Security & Access Control](https://github.com/bao2902/doc_snowflake/wiki/1.-Use-Snowflake-RSA-Key%E2%80%90Pair-Authentication,-Dynamic-Data-Masking,-Column%E2%80%90Level-Encryption-&-Decryption) | RSA Key-Pair, Dynamic Data Masking, Column Encryption |
+| **External Integrations**| [2. External Cloud Storage Access](https://github.com/bao2902/doc_snowflake/wiki/2.-Use-Snowflake-to-query-AWS-S3-and-Azure-Storage) | Querying AWS S3 & Azure Storage |
+| **Code Execution** | [3. Python Execution & Notebooks](https://github.com/bao2902/doc_snowflake/wiki/3.-Use-Snowflake-Python-File-and-Notebook) | Snowpark Python scripts & Snowflake Notebooks |
+| **Analytics & Apps** | [4. Streamlit Apps & Semantic Layer](https://github.com/bao2902/doc_snowflake/wiki/4.-Use-Snowflake-Streamlit-App-and-Semantic-View) | Native Streamlit Applications & Semantic Views |
+| **Governance & Standards**| [9. Snowflake Best Practices](https://github.com/bao2902/doc_snowflake/wiki/9.-Snowflake-Best-Practices) | Virtual warehouse sizing, clustering, RBAC, and cost governance |
 
 ### 🔷 Azure SQL Database & Relational Data Warehousing
-* **[Kimball Star Schema Design in Azure SQL Database](https://github.com/bao2902/doc_azure_sql_database/wiki/Design-and-Implement-Kimball-Star-Schema-Data-Warehouse-in-Azure-SQL-Database)**
+* **[1. Kimball Star Schema Design in Azure SQL Database](https://github.com/bao2902/doc_azure_sql_database/wiki/1.-Design-and-Implement-Kimball-Star-Schema-Data-Warehouse-in-Azure-SQL-Database)**
   * *Dimensional modeling, Fact and Dimension table design, and relational DW implementation.*
-* **[Azure SQL Database Best Practices](https://github.com/bao2902/doc_azure_sql_database/wiki/Azure-SQL-Database-Best-Practices)**
+* **[9. Azure SQL Database Best Practices](https://github.com/bao2902/doc_azure_sql_database/wiki/9.-Azure-SQL-Database-Best-Practices)**
   * *Indexing strategies, query performance tuning, partitioning, and security hardening.*
 
 ---
@@ -107,7 +110,7 @@ Security governance, multi-cloud storage integrations, applications, and archite
 ## 🧱 Azure Data Platform & Lakehouse Governance
 
 ### 🏭 Azure Data Factory (ADF)
-* **[Azure Data Factory Best Practices](https://github.com/bao2902/doc_azure_data_factory/wiki/Azure-Data-Factory-Best-Practices)**
+* **[9. Azure Data Factory Best Practices](https://github.com/bao2902/doc_azure_data_factory/wiki/9.-Azure-Data-Factory-Best-Practices)**
   * *Pipeline parameterization, integration runtime sizing, error handling, and metadata-driven orchestration.*
 
 ### 🧱 Azure Databricks Lakehouse & Governance
@@ -135,24 +138,24 @@ Unified Lakehouse architecture, Delta Lake ingestion, real-time streaming, and e
 ## 🔄 Ingestion, Streaming & Transformation (ELT / Reverse ETL)
 
 ### ⚡ Streaming & Log-Based CDC
-* **[PostgreSQL to Snowflake via Kafka CDC](https://github.com/bao2902/doc_logbasedcdc/wiki/Use-Kafka-to-stream-data-from-PostgreSQL-to-Snowflake)**
+* **[1. PostgreSQL to Snowflake via Kafka CDC](https://github.com/bao2902/doc_logbasedcdc/wiki/1.-Use-Kafka-to-stream-data-from-PostgreSQL-to-Snowflake)**
   * *Log-based Change Data Capture with Debezium, Apache Kafka, and Snowflake Sink.*
 
 ### 🚚 Fivetran Ingestion & Activations
-* **[On-Premises SQL Server to Snowflake Ingestion](https://github.com/bao2902/doc_fivetran/wiki/1.-Use-Fivetran-to-load-data-from-On-Premise-SQL-Server-to-Snowflake)**
+* **[1. On-Premises SQL Server to Snowflake Ingestion](https://github.com/bao2902/doc_fivetran/wiki/1.-Use-Fivetran-to-load-data-from-On-Premise-SQL-Server-to-Snowflake)**
   * *Automated raw database ingestion to Snowflake staging.*
-* **[Fivetran & dbt Core Data Transformation](https://github.com/bao2902/doc_fivetran/wiki/2.-Use-Fivetran-and-dbt-Core-to-transform-data-in-Snowflake)**
+* **[2. Fivetran & dbt Core Data Transformation](https://github.com/bao2902/doc_fivetran/wiki/2.-Use-Fivetran-and-dbt-Core-to-transform-data-in-Snowflake)**
   * *In-warehouse modeling integrated with Fivetran connectors.*
-* **[Snowflake to AWS S3 Reverse ETL](https://github.com/bao2902/doc_fivetran/wiki/3.-Use-Fivetran-Activations-Reverse-ETL-to-move-data-from-Snowflake-to-AWS-S3)**
+* **[3. Snowflake to AWS S3 Reverse ETL](https://github.com/bao2902/doc_fivetran/wiki/3.-Use-Fivetran-Activations-Reverse-ETL-to-move-data-from-Snowflake-to-AWS-S3)**
   * *Data activation moving refined Snowflake tables back to cloud storage.*
 
 ### 🛠️ dbt Transformation Architecture
-* **[dbt Cloud & Fivetran Transformations](https://github.com/bao2902/doc_dbt/wiki/Use-dbt-Cloud-and-Fivetran-to-transform-data-in-Snowflake)**
+* **[1. dbt Cloud & Fivetran Transformations](https://github.com/bao2902/doc_dbt/wiki/1.-Use-dbt-Cloud-and-Fivetran-to-transform-data-in-Snowflake)**
   * *Managed dbt Cloud CI/CD orchestration, scheduled runs, and documentation.*
 
 ---
 
 ## 📜 API Design & Data Documentation
 
-* **[OpenAPI Specification Management with Redocly](https://github.com/bao2902/doc_openapi/wiki/Use-Redocly-to-lint,-preview,-and-build-OpenAPI-Specification)**
+* **[1. OpenAPI Specification Management with Redocly](https://github.com/bao2902/doc_openapi/wiki/1.-Use-Redocly-to-lint,-preview,-and-build-OpenAPI-Specification)**
   * *API schema linting, interactive previewing, and automated HTML documentation builds.*
