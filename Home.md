@@ -55,7 +55,7 @@ Direct link to detailed project breakdowns: **[View All Production Projects](htt
 
 ---
 
-## 🏗️ Infrastructure as Code (IaC), CI/CD & Cloud Services
+## 🏗️ Infrastructure as Code (IaC), CI/CD & DevOps
 
 ### 🛠️ Terraform & AWS Provisioning
 | Step / Component | Architecture Guide | Key Technologies |
@@ -64,11 +64,21 @@ Direct link to detailed project breakdowns: **[View All Production Projects](htt
 | **02. Pipeline** | [Deploy AWS Glue ETL Job](https://github.com/bao2902/doc_terraform/wiki/2.-Use-Terraform-to-deploy-AWS-Glue-ETL-Job-to-load-data-from-Azure-SQL-Database-to-Snowflake) | Azure SQL $\rightarrow$ AWS Glue $\rightarrow$ Snowflake |
 | **03. Monitoring** | [Deploy Job Monitoring Process](https://github.com/bao2902/doc_terraform/wiki/3.-Use-Terraform-to-deploy-Job-Monitoring-Process-with-AWS-EventBridge,-Lambda,-and-SNS) | EventBridge, Lambda, SNS Notifications |
 
-### 🔄 CI/CD & Database Migrations
+### 🔄 GitHub Actions CI/CD
 * **[GitHub Actions & schemachange Deployment for Snowflake](https://github.com/bao2902/doc_github/wiki/Use-GitHub-Actions-workflow-and-schemachange-tool-to-deploy-Snowflake-SQL-scripts)**
   * *Automated DevOps pipeline executing versioned Snowflake SQL scripts using GitHub Actions and schemachange.*
 
-### ☁️ AWS Glue & Serverless Data Engineering
+### 🚀 Azure DevOps CI/CD
+* **[1. Azure Data Factory CI/CD Pipelines](https://github.com/bao2902/doc_azure_devops/wiki/1.-Use-Azure-DevOps-to-create-Azure-Data-Factory-CI-and-CD-pipelines)**
+  * *Automated build and release pipelines deploying ADF ARM templates across environments.*
+* **[2. Azure SQL Database CI/CD Pipelines](https://github.com/bao2902/doc_azure_devops/wiki/2.-Use-Azure-DevOps-to-create-Azure-SQL-Database-CI-and-CD-pipelines)**
+  * *Database schema build validation and automated DACPAC deployments via Azure DevOps.*
+
+---
+
+## ☁️ AWS Cloud Data Engineering & Automation
+
+### ⚙️ AWS Glue & Serverless ETL
 * **[1. Azure SQL to Snowflake via Glue Visual ETL](https://github.com/bao2902/doc_aws_glue/wiki/1.-Use-Glue-Visual-ETL-to-load-data-from-Azure-SQL-Database-to-Snowflake)**
   * *GUI-driven ETL pipeline loading data into Snowflake staging.*
 * **[2. Glue Crawler & Workflow Setup](https://github.com/bao2902/doc_aws_glue/wiki/2.-Use-Glue-crawler-and-workflow)**
@@ -110,6 +120,8 @@ Security governance, multi-cloud storage integrations, applications, and archite
 ## 🧱 Azure Data Platform & Lakehouse Governance
 
 ### 🏭 Azure Data Factory (ADF)
+* **[1. ETL/ELT Orchestration & `adf_publish` Deployment](https://github.com/bao2902/doc_azure_data_factory/wiki/1.-Use-Azure-Data-Factory-for-ETL-ELT-and-publish-artifacts-to-adf_publish-branch)**
+  * *Building data integration pipelines and publishing ARM template artifacts to the `adf_publish` branch.*
 * **[9. Azure Data Factory Best Practices](https://github.com/bao2902/doc_azure_data_factory/wiki/9.-Azure-Data-Factory-Best-Practices)**
   * *Pipeline parameterization, integration runtime sizing, error handling, and metadata-driven orchestration.*
 
