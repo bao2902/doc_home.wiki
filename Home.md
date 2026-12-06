@@ -3,7 +3,7 @@
 
 Welcome to the central documentation hub. This repository organizes end-to-end industry career experience, modern data architectures, AI agent engineering, CI/CD pipelines, best practices, and Infrastructure as Code (IaC) blueprints across the enterprise software and data stack.
 
-<img alt="image" src="https://github.com/user-attachments/assets/a7e3517f-057c-4e10-8efe-f1de21a2b807" />
+<img alt="image" src="https://github.com/user-attachments/assets/c297315a-ea54-4c42-97e6-c1371e6f7ed6" />
 
 ---
 
